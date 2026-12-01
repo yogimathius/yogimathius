@@ -21,7 +21,7 @@ Senior software engineer working on developer infrastructure, API tooling, and A
 - Web and APIs: React, Rails, GraphQL, Node.js, Phoenix, WebAssembly
 - Data and delivery: PostgreSQL, Redis, Google Cloud Platform, GitHub Actions, CI/CD
 - Testing: Jest, RSpec, Cypress, Playwright, Load Testing
-- AI: MCP, multi-agent orchestration, agent-assisted development workflows
+- AI: MCP, multi-agent orchestration, agent-assisted development workflows, software factories
 
 ## Latest Writing
 
