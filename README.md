@@ -20,7 +20,7 @@ Senior software engineer working on developer infrastructure, API tooling, and A
 - Languages: TypeScript, Ruby, Rust, Go, Python, C, Elixir
 - Web and APIs: React, Rails, GraphQL, Node.js, Phoenix, WebAssembly
 - Data and delivery: PostgreSQL, Redis, Google Cloud Platform, GitHub Actions, CI/CD
-- Testing: Jest, RSpec, Cypress
+- Testing: Jest, RSpec, Cypress, Playwright, Load Testing
 - AI: MCP, multi-agent orchestration, agent-assisted development workflows
 
 ## Latest Writing
